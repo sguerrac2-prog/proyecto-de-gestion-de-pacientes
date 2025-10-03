@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Pacientes</title>
+</head>
+<body>
+    <h1>Pacientes Registrados</h1>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Fecha de nacimiento</th>
+            <th>Género</th>
+            <th>Dirección</th>
+            <th>Teléfono</th>
+            <th>Email</th>
+            <th>Acciones</th>
+        </tr>
+        {% for paciente in pacientes %}
+        <tr>
+            <td>{{ paciente[0] }}</td>
+            <td>{{ paciente[1] }}</td>
+            <td>{{ paciente[2] }}</td>
+            <td>{{ paciente[3] }}</td>
+            <td>{{ paciente[4] }}</td>
+            <td>{{ paciente[5] }}</td>
+            <td>{{ paciente[6] }}</td>
+            <td>{{ paciente[7] }}</td>
+             <td>
+                    <a href="/editar/{{ paciente[0] }}">Editar</a> |
+                 <a href="/eliminar/{{ paciente[0] }}" onclick="return confirm('¿Estás seguro de que quieres eliminar este paciente?');">Eliminar</a>
+                </td> <!-- ✅ Botón por fila -->
+        </tr>
+        {% endfor %}
+    </table>
+<br>
+    <a href="/">← Volver al registro</a>
+
+</body>
+</html>
+

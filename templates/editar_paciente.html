@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editar Paciente</title>
+</head>
+<body>
+    <h1>Editar Paciente</h1>
+
+    <form action="/actualizar/{{ paciente[0] }}" method="POST">
+        <label>Nombre:</label>
+        <input type="text" name="nombre" value="{{ paciente[1] }}"><br>
+
+        <label>Apellido:</label>
+        <input type="text" name="apellido" value="{{ paciente[2] }}"><br>
+
+        <label>Fecha de Nacimiento:</label>
+        <input type="date" name="fecha_nacimiento" value="{{ paciente[3] }}"><br>
+
+        <label>Género:</label>
+        <input type="text" name="genero" value="{{ paciente[4] }}"><br>
+
+        <label>Dirección:</label>
+        <input type="text" name="direccion" value="{{ paciente[5] }}"><br>
+
+        <label>Teléfono:</label>
+        <input type="text" name="telefono" value="{{ paciente[6] }}"><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" value="{{ paciente[7] }}"><br>
+
+        <button type="submit">Actualizar</button>
+    </form>
+
+    <br>
+    <a href="/pacientes">← Cancelar y volver</a>
+</body>
+</html>

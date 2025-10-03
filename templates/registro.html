@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Paciente</title>
+</head>
+<body>
+    <h2>Formulario de Registro de Pacientes</h2>
+    <form action="/guardar" method="POST">
+        <label>Nombre:</label><br>
+        <input type="text" name="nombre" required><br>
+
+        <label>Apellido:</label><br>
+        <input type="text" name="apellido" required><br>
+
+        <label>Fecha de nacimiento:</label><br>
+        <input type="date" name="fecha_nacimiento" required><br>
+
+        <label>Género:</label><br>
+        <input type="text" name="genero"><br>
+
+        <label>Dirección:</label><br>
+        <textarea name="direccion"></textarea><br>
+
+        <label>Teléfono:</label><br>
+        <input type="text" name="telefono"><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <button type="submit">Registrar</button>
+    </form>
+</body>
+</html>
